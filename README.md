@@ -1,68 +1,79 @@
-<h1 align="center">Hi 👋, I'm Gowtham A</h1>
+<h1 align="center">👋 Hi, I'm Gowtham A</h1>
 
 <h3 align="center">Embedded Systems | Firmware Development | IoT</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Aspiring+Embedded+Firmware+Engineer;Embedded+C+%7C+ARM7+%7C+IoT;Building+Smart+Embedded+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Aspiring+Embedded+Firmware+Engineer;Embedded+C+%7C+ARM7+%7C+IoT;Building+Smart+Embedded+Systems;Hardware+%26+Firmware+Development" alt="Typing Animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gowthamdeena0-web&label=Profile%20Views&color=007ACC&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=gowthamdeena0-web&label=Profile%20Views&color=007ACC&style=for-the-badge" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:007ACC&height=55&section=header&text=About%20Me&fontSize=25&fontColor=ffffff&animation=fadeIn" />
+</p>
+
 - 🎓 B.E. Electronics and Communication Engineering Graduate.
 - 🏫 Velalar College of Engineering and Technology, Erode.
-- 📚 Currently pursuing Advanced Embedded Systems Training at Vector Institute, Chennai.
+- 📚 Advanced Embedded Systems Trainee at Vector Institute, Chennai.
 - 🎯 Aspiring Embedded Firmware Engineer.
-- 🔧 Interested in Embedded C, Microcontrollers and Hardware Interfacing.
-- 📡 Learning CAN, UART, SPI and I2C protocols.
-- 💡 Passionate about developing real-world embedded solutions.
+- 🔧 Passionate about Embedded C, ARM7 and Hardware Interfacing.
+- 📡 Working with UART, SPI, I2C and CAN protocols.
+- 💡 Interested in IoT and real-world embedded applications.
 - 📍 Tamil Nadu, India.
-- 💼 Open to entry-level Embedded Systems and Firmware Engineer opportunities.
+- 💼 Open to entry-level Embedded Systems and Firmware Engineer roles.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 💻 Programming Languages
+### Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp&theme=dark" alt="C and C++" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,arduino,linux,git,github,vscode&theme=dark" />
 </p>
 
-- C Programming
-- Embedded C
-- C++
+### Microcontrollers & Hardware
 
-### 🔌 Microcontrollers & Hardware
+<p align="center">
+  <img src="https://img.shields.io/badge/ARM7-LPC2129-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/8051-Microcontroller-008080?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Arduino-UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/8086-Microprocessor-673AB7?style=for-the-badge" />
+</p>
 
-- LPC2129 (ARM7)
-- 8051 Microcontroller
-- Arduino UNO
-- 8086 Microprocessor
-- Sensor Interfacing
 - GPIO Programming
 - Timers and Interrupts
+- PWM Generation
 - LCD Interfacing
-- PWM
+- Sensor Interfacing
+- RFID Authentication
 
-### 📡 Communication Protocols
+---
+
+## 📡 Communication Protocols
 
 <p align="center">
-  <img src="https://img.shields.io/badge/UART-007ACC?style=for-the-badge" alt="UART" />
-  <img src="https://img.shields.io/badge/SPI-009688?style=for-the-badge" alt="SPI" />
-  <img src="https://img.shields.io/badge/I2C-FF9800?style=for-the-badge" alt="I2C" />
-  <img src="https://img.shields.io/badge/CAN-1565C0?style=for-the-badge" alt="CAN" />
+  <img src="https://img.shields.io/badge/UART-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SPI-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/I2C-FF9800?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CAN-1565C0?style=for-the-badge" />
 </p>
 
-### ⚙️ Tools & Technologies
+---
+
+## ⚙️ Tools & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,vscode,git,github,linux&theme=dark" alt="Tools" />
+  <img src="https://img.shields.io/badge/Keil-uVision-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Proteus-Simulation-673AB7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Flash%20Magic-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge" />
 </p>
 
 - Keil µVision
@@ -86,7 +97,11 @@
 - Designed a three-attempt password lockout mechanism.
 - Integrated LCD, DC motor, LED and buzzer for access control.
 
-🔗 [View Project Repository](https://github.com/gowthamdeena0-web/Smart-Bank-Locker-Access-System-with-Password-and-RFID-)
+<p>
+  <a href="https://github.com/gowthamdeena0-web/Smart-Bank-Locker-Access-System-with-Password-and-RFID-">
+    <img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -139,9 +154,9 @@
 
 ## 📚 Professional Training
 
-**Advanced Embedded Systems Training**
+### Advanced Embedded Systems Training
 
-Vector Institute, Chennai
+**Vector Institute, Chennai**
 
 - Embedded C Programming
 - ARM7 LPC2129
@@ -164,15 +179,23 @@ Vector Institute, Chennai
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gowthamdeena0-web&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=gowthamdeena0-web&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gowthamdeena0-web&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gowthamdeena0-web&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=gowthamdeena0-web&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=gowthamdeena0-web&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gowthamdeena0-web&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
@@ -181,19 +204,23 @@ Vector Institute, Chennai
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gowtham-a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
   <a href="mailto:gowthamdeena0@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
   <a href="https://github.com/gowthamdeena0-web">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:007ACC&height=100&section=footer" />
+</p>
 
 <p align="center">
   <b>⚡ Learn Embedded C | Build Firmware | Create Innovation ⚡</b>
